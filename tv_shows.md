@@ -737,6 +737,7 @@
   * Season 5 (Episode 1-12)
   * Season 6 (Episode 1-12)
   * Season 7 (Episode 1-12)
+  * Season 8 (Episode 1-12)
 * 황혼에서 새벽까지: 시리즈 (From Dusk till Dawn: The Series)
   * Season 1 (Episode 1-10)
   * Season 2 (Episode 1-10)
