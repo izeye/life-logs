@@ -310,6 +310,7 @@
 * 스크루지: 크리스마스 캐럴 (Scrooge: A Christmas Carol, 2022)
 * 스타게이트 (Stargate, 1994)
 * 스테이시스 (Stasis, 2017)
+* 스텝스 (Steps, 2026)
 * 스트레스 제로 (STRESS ZERO, 2020)
 * 스파이 (Spy, 2015)
 * 스파이 게임 (Spy Game, 2001)
