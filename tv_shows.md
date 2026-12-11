@@ -178,6 +178,8 @@
   * Season 1 (Episode 1-6)
   * Season 2 (Episode 1-6)
   * Season 3 (Episode 1-6)
+* 라이어니스: 특수 작전팀 (Special Ops: Lioness)
+  * Season 1 (Episode 1-8)
 * 라이징 임팩트
   * Season 1 (Episode 1-12)
   * Season 2 (Episode 1-14)
