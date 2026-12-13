@@ -175,6 +175,7 @@
 * 메이의 새빨간 비밀 (Turning Red, 2022)
 * 메이즈 러너 (The Maze Runner, 2014)
 * 메이즈 러너: 스코치 트라이얼 (Maze Runner: Scorch Trials, 2015)
+* 명탐정 피카츄 (Pokémon Detective Pikachu, 2019)
 * 모가디슈 (Escape from Mogadishu, 2021)
 * 모노노케 히메 (The Princess Mononoke, 2003)
 * 모아나 (Moana, 2016)
