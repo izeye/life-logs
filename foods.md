@@ -30,6 +30,7 @@
 * 상하치즈 브리, 매일유업(주)
 * 서주 초코멜로 젤리, 서주제과(주)
 * 서주 흔들어차차 사우어, 서주제과(주)
+* 솔티드카라멜 에그타르트, Casa do Crespo, Fabrica de Docaria, Lda, Portugal
 * 수미칩 오리지널, 농심
 * 시나몬 에그타르트, Casa do Crespo, Fabrica de Docaria, Lda, Portugal
 * 엠보그 브리 치즈, ARLA FOODS AMBA, TROLDHEDE MEJERI, Denmark
