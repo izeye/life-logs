@@ -13,6 +13,7 @@
 * 래핑카우 벨큐브 파티믹스, FROMAGERIES BEL PRODUCTION, France
 * 래핑카우 벨큐브 피크닉 믹스, FROMAGERIES BEL PRODUCTION, France
 * 리얼 그래놀라 오리지널, 농심켈로그(주)
+* 리코타치즈 딸기산드, 주식회사 너랑
 * 마가렛트 오리지널, (주)롯데웰푸드
 * 마로마로 레몬맛, 서주제과(주)
 * 맛군밤, TANGSHAN LIYUAN INDUSTRIAL CO.,LTD, China
