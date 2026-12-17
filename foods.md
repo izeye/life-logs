@@ -55,6 +55,7 @@
 * 카스텔로 브리, ARLA FOODS AMBA, TROLDHEDE MEJERI, Denmark
 * 카카오별, 한살림
 * 킨더 초콜릿, Ferrero Food(Hangzhou) Co. Ltd., China
+* 탕종 모닝빵 올리브롤치즈, 브레드타임
 * 탕종 모닝빵 초코, 브레드타임
 * 탱글탱글 리치맛, 서주제과(주)
 * 탱글탱글 배맛, 서주제과(주)
