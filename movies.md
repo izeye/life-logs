@@ -62,6 +62,7 @@
 * 극장판 아따맘마3D : 엄마는 초능력자 (ATASHINCHI THE 3D MOVIE, 2011)
 * 극장판 주술회전 0 (劇場版 呪術廻戦 0, Jujutsu Kaisen: Zero, 2021)
 * 극장판 짱구는 못말려: 격돌! 낙서왕국과 얼추 네 명의 용사들 (Crayon Shin-chan: Crash! Scribble Kingdom and Almost Four Heroes, 2020)
+* 극장판 치이카와 인어 섬의 비밀 (映画ちいかわ 人魚の島のひみつ, Chiikawa the Movie: The Secret of Mermaid Island, 2026)
 * 극장판 포켓몬스터 너로 정했다! (Pokemon the movie: I Choose You!, 2017)
 * 극장판 포켓몬스터 모두의 이야기 (劇場版ポケットモンスター みんなの物語, Pokemon the Movie: The Power of Us)
 * 극장판 포켓몬스터: 정글의 아이, 코코 (劇場版ポケットモンスター ココ, Pokemon the Movie: Secrets of the Jungle, 2020)
