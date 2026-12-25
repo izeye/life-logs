@@ -1,6 +1,7 @@
 # Foods
 ## Sweets
 * 건망고, FARM STORY PRODUCTION-TRADING COMPANY LIMITED, Vietnam
+* 고다 웨지, HAZELEGER KAAS B.V., Netherlands
 * 과일 먹은 마시멜로, SHANTOU AUSMAN FOODS INDUSTRY CO.,LTD, China
 * 구워 만든 곡물 그대로 24 단호박, (주)개미식품
 * 구워 만든 곡물 그대로 24 오리지널, (주)개미식품
