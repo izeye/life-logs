@@ -38,6 +38,7 @@
 * 솔티드카라멜 에그타르트, Casa do Crespo, Fabrica de Docaria, Lda, Portugal
 * 수미칩 오리지널, 농심
 * 시나몬 에그타르트, Casa do Crespo, Fabrica de Docaria, Lda, Portugal
+* 아미카 엘도라다 포테이토칩, Amica Chips S.P.A, Italy
 * 엠보그 브리 치즈, ARLA FOODS AMBA, TROLDHEDE MEJERI, Denmark
 * 오넛티 땅콩버터 크런치, (주)오넛티컴퍼니
 * 오늘좋은 블랙페퍼 쉬림프 새우칩, 미찌푸드(주)
