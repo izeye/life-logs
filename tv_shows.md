@@ -711,6 +711,7 @@
 * 프롬 (From)
   * Season 1 (Episode 1-10)
   * Season 2 (Episode 1-10)
+  * Season 3 (Episode 1-10)
 * 프롬 더 콜드 (Episode 1-8)
 * 플래시 (The Flash)
   * Season 1 (Episode 1-23)
