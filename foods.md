@@ -6,6 +6,7 @@
 * 구워 만든 곡물 그대로 24 단호박, (주)개미식품
 * 구워 만든 곡물 그대로 24 오리지널, (주)개미식품
 * 구워 만든 곡물 그대로 24 인절미맛, (주)개미식품
+* 깜보졸라, Kaeserei Champignon Hofmeister GmbH & Co. KG, Germany
 * 나뚜루 초코, 롯데웰푸드(주)
 * 내맘몰랑쏘옥~복숭아, 서주제과(주)
 * 너즈 구미 클러스터 레인보우, JELLY BELLY CANDY COMPANY (THAILAND) LTD, Thailand
