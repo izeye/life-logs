@@ -21,6 +21,7 @@
 * 맛군밤, TANGSHAN LIYUAN INDUSTRIAL CO.,LTD, China
 * 몽쉘 프리미엄 생크림케이크 리치 치즈 & 카라멜, (주)롯데웰푸드
 * 무뚝뚝 고구마칩, (주)오리온
+* 미니멜츠 빅 망고, (주)동학식품
 * 미니베어 크랜베리 버터쿠키, XINXIANG LV YUAN FOOD CO.,LTD, China
 * 밀크카라멜, (주)한샘식품
 * 밤양갱, (주)크라운제과
