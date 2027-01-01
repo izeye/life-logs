@@ -135,6 +135,7 @@
 * 드라이브 (Drive, 2024)
 * 드래곤 길들이기 (How to Train Your Dragon, 2010)
 * 드래곤 길들이기 (How to Train Your Dragon, 2025)
+* 드래곤 길들이기 2 (How to Train Your Dragon 2, 2014)
 * 라야와 마지막 드래곤 (Raya and the Last Dragon, 2020)
 * 라이온 킹 (The Lion King, 1994)
 * 라테와 마법의 돌 (Latte and the Magic Waterstone, 2020)
